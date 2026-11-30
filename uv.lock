@@ -83,11 +83,11 @@ wheels = [
 
 [[package]]
 name = "click"
-version = "8.5.0"
+version = "8.5.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/c7/0e/7fa0ef50764b67090eca4114772a2abf8b6148198475e54c660b97caeee6/click-8.5.0.tar.gz", hash = "sha256:ba0d2089de75ea0310e2dde03160e6ca10009947fb95a182f9b54021bb272e34", size = 382235, upload-time = "2026-08-26T13:33:14.56Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/45/37/edbf1b0707709013c0cf2e8317e03d97ed29bf4cac709fe328904ae92a38/click-8.5.1.tar.gz", hash = "sha256:9bbfada76703fd1d784b83eea012e3e8c6a001a876543ef104fa56aaaeb072b4", size = 399151, upload-time = "2026-11-06T17:37:01.021Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/58/50/6c0d534c5f134586a8e1ba4e330569e32f057e33372ae556463212fb4cd3/click-8.5.0-py3-none-any.whl", hash = "sha256:255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360", size = 125251, upload-time = "2026-08-26T13:33:12.928Z" },
+    { url = "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl", hash = "sha256:8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37", size = 126163, upload-time = "2026-11-06T17:36:59.287Z" },
 ]
 
 [[package]]
@@ -220,7 +220,7 @@ wheels = [
 
 [[package]]
 name = "harlequin"
-version = "2.17.0"
+version = "2.18.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -242,9 +242,9 @@ dependencies = [
     { name = "tree-sitter-sql" },
     { name = "wcwidth" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c6/0c/d2f0eaf8ca5b6d1e484906013e3670838891ec286cf064f2f04bd9e19e55/harlequin-2.17.0.tar.gz", hash = "sha256:2e129308168a72e71c336c5679978a5385efb89d32507d3e1d6e1f773ee6dda1", size = 326811, upload-time = "2026-10-26T21:44:49.561Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/06/ab/8042af82e03ee1152792ac04e81124da66659283166c04dc712854987274/harlequin-2.18.0.tar.gz", hash = "sha256:8b2797c945dbd5d96279eb9ac5028464d4d0b870f5d7beea7309309ccee802fd", size = 328217, upload-time = "2026-11-25T21:35:42.39Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2c/12/edad22f66047c8298c77c80c27dd2a7bace7e753d6892e09acd226b6fac0/harlequin-2.17.0-py3-none-any.whl", hash = "sha256:436aff5f94bff0611aeca474b4fc47cd541b4439b997a798e2eddceaa53cada1", size = 355514, upload-time = "2026-10-26T21:44:46.253Z" },
+    { url = "https://files.pythonhosted.org/packages/7a/6e/a16864fc660b700f1ffa798dde0557037724433325da14347384e0834a34/harlequin-2.18.0-py3-none-any.whl", hash = "sha256:51c37d2d5e65bea21aa0468a222ac1c077f4225c1852b1cda029599f1818fb90", size = 356776, upload-time = "2026-11-25T21:35:39.872Z" },
 ]
 
 [[package]]
@@ -275,7 +275,7 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "harlequin", specifier = "==2.17.0" },
+    { name = "harlequin", specifier = "==2.18.0" },
     { name = "mypy", specifier = ">=2.4,<3" },
     { name = "pre-commit", specifier = ">=3.5.0,<4" },
     { name = "pytest", specifier = ">=9,<10" },
@@ -1265,7 +1265,7 @@ syntax = [
 
 [[package]]
 name = "textual-fastdatatable"
-version = "0.19.3"
+version = "0.19.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyarrow", version = "25.0.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
@@ -1274,9 +1274,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "tzdata", marker = "sys_platform == 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f8/d7/53a2950fe3ce9c6d7f07961359ef34d510929a4bd7e30a0bc7ded888b9db/textual_fastdatatable-0.19.3.tar.gz", hash = "sha256:3b76a82c3a0637e29f603ca9d952393a7a6a7ec1a6ebc5e2a698beb1b233dfee", size = 53852, upload-time = "2026-09-16T18:31:05.586Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/19/38/440fb4f9a6007291301a6f8facdb79e0a430d2df3ef2fbd07d5b54783b44/textual_fastdatatable-0.19.5.tar.gz", hash = "sha256:5e6140e13f6a18d6ea827d1e97e9cb8be12253fad4ad58e14afd6dab966c35bc", size = 62151, upload-time = "2026-10-27T19:15:38.299Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/10/6c/f1ab71cd3931bd0d378a58b6c3c0330ee882b7a3b16d9b0960a3062dd298/textual_fastdatatable-0.19.3-py3-none-any.whl", hash = "sha256:53d706b09e2759a8ea0c6a65956b5acd2847c86ac54116d5ca30ff26c135546f", size = 51364, upload-time = "2026-09-16T18:31:03.635Z" },
+    { url = "https://files.pythonhosted.org/packages/d0/9d/87684707a38a87a0d66f190bb0dc8a4fd83a9649d21105b6df8231b0a308/textual_fastdatatable-0.19.5-py3-none-any.whl", hash = "sha256:ebdc5e688002066463f73592ce5ab84b929fc7fb4e31113a660801805299f509", size = 60299, upload-time = "2026-10-27T19:15:36.78Z" },
 ]
 
 [[package]]
